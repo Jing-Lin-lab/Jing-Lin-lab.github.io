@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jing Lin</title>
+<meta name="description" content="Jing Lin is a Postdoctoral Scholar at Stanford Graduate School of Business studying norms, inequality, culture, trust, and cooperation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --ink:#1a1a1a;
+  --ink-2:#4a4a4a;
+  --ink-3:#8a8a8a;
+  --rule:#e4e4e4;
+  --accent:#2f6ea8;
+  --accent-soft:#eaf2f9;
+  --red:#8C1515;
+  --serif:"Source Serif 4","Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#151517; --ink:#ececed; --ink-2:#b4b4b6; --ink-3:#83838a;
+    --rule:#2c2c30; --accent:#7fb3e0; --accent-soft:#1c2a36;
+    --red:#c25050;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.72 var(--sans);-webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding:0 32px}
+@media(max-width:640px){.wrap{padding:0 22px}}
+
+/* nav */
+header.bar{
+  position:sticky;top:0;z-index:30;background:var(--bg);
+  border-top:4px solid var(--red);
+  border-bottom:1px solid var(--rule);
+}
+header.bar .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;height:56px}
+header.bar .me{font-weight:600;font-size:15.5px;letter-spacing:-.01em}
+header.bar nav{display:flex;gap:24px;font-size:14.5px}
+header.bar nav a{color:var(--ink-2);text-decoration:none;position:relative;padding-bottom:3px}
+header.bar nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;
+  background:var(--red);transition:right .25s ease;
+}
+header.bar nav a:hover{color:var(--red)}
+header.bar nav a:hover::after{right:0}
+
+/* intro */
+.intro{display:grid;grid-template-columns:250px 1fr;gap:46px;padding:60px 0 18px;align-items:start}
+@media(max-width:720px){.intro{grid-template-columns:1fr;gap:28px;padding-top:40px}}
+.portrait{position:sticky;top:86px}
+@media(max-width:720px){.portrait{position:static;max-width:230px}}
+.portrait .frame{
+  width:100%;aspect-ratio:3/4;overflow:hidden;background:var(--accent-soft);
+  display:grid;place-items:center;
+}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait .mono{font-family:var(--serif);font-size:52px;color:var(--accent);opacity:.4}
+.portrait .mono[hidden]{display:none}
+.portrait .side{margin-top:16px;font-size:14px;line-height:1.7}
+.portrait .side a{display:block;text-decoration:none;color:var(--ink-2)}
+.portrait .side a:hover{color:var(--accent);text-decoration:underline}
+.portrait .note{margin-top:10px;font-size:11.5px;color:var(--ink-3);line-height:1.5}
+.portrait .note[hidden]{display:none}
+
+h1{font-family:var(--serif);font-size:2.45rem;font-weight:400;letter-spacing:-.02em;margin:0 0 4px;line-height:1.1}
+.pron{font-size:14px;color:var(--ink-3);margin:0 0 20px}
+.aff{font-size:15.6px;color:var(--ink-2);margin:0 0 24px;line-height:1.68}
+.aff b{color:var(--ink);font-weight:600}
+p{margin:0 0 18px;color:var(--ink-2)}
+.intro p{font-size:15.2px;line-height:1.7}
+.intro p:last-child{margin-bottom:0}
+#teaching p,#more p{font-size:15.2px;line-height:1.7;max-width:72ch}
+
+/* sections */
+section{padding:44px 0;border-top:1px solid var(--rule);margin-top:44px}
+h2{
+  font-family:var(--serif);font-size:1.4rem;font-weight:400;letter-spacing:-.015em;
+  margin:0 0 22px;color:var(--ink);
+}
+h2::before{
+  content:"";display:block;width:30px;height:3px;background:var(--red);
+  border-radius:1px;margin-bottom:14px;
+}
+h3{
+  font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);
+  font-weight:640;margin:30px 0 12px;
+}
+h3:first-of-type{margin-top:0}
+
+/* papers */
+.paper{padding:16px 14px;margin:0 -14px;border-bottom:1px solid var(--rule);border-radius:6px}
+.paper:last-child{border-bottom:0}
+.paper .t{font-size:16.6px;color:var(--ink);line-height:1.5;margin:0 0 4px;font-weight:520}
+.paper .a{font-size:14.5px;color:var(--ink-2);margin:0}
+.paper .a i{font-style:italic}
+.paper .s{font-size:13.5px;color:var(--ink-3);margin:5px 0 0}
+.paper .s em{font-style:normal;color:var(--red)}
+.paper{transition:background-color .25s}
+.paper:hover{background:color-mix(in srgb,var(--accent-soft) 42%,transparent)}
+.paper .abs{font-size:14.8px;color:var(--ink-2);margin:9px 0 0;line-height:1.6;max-width:66ch}
+
+ul.plain{margin:0;padding:0;list-style:none}
+ul.plain li{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15.5px;color:var(--ink-2);line-height:1.6}
+ul.plain li:last-child{border-bottom:0}
+ul.plain b{color:var(--ink);font-weight:600}
+ul.plain .yr{color:var(--ink-3);font-size:13.5px;margin-right:10px;font-variant-numeric:tabular-nums}
+
+footer{border-top:1px solid var(--rule);padding:30px 0 56px;font-size:13.5px;color:var(--ink-3)}
+
+/* reveal animation */
+.js .fx{opacity:0;transform:translateY(12px);
+  transition:opacity .65s cubic-bezier(.22,.61,.36,1),transform .65s cubic-bezier(.22,.61,.36,1)}
+.js .fx.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .fx{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media print{
+  header.bar,.portrait .side{display:none}
+  body{font-size:10.5pt;color:#000;background:#fff}
+  section{padding:12px 0;break-inside:avoid}
+  .js .fx{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <span class="me">Jing Lin</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="Jing_Lin_CV.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="intro" id="about">
+    <div class="portrait">
+      <div class="frame">
+        <img src="photo.jpg" alt="Jing Lin"
+             onerror="this.remove();document.getElementById('m').hidden=false;document.getElementById('n').hidden=false;">
+        <span class="mono" id="m" hidden>JL</span>
+      </div>
+      <div class="side">
+        <a href="mailto:jinglin1@stanford.edu">jinglin1@stanford.edu</a>
+        <a href="Jing_Lin_CV.pdf">Curriculum Vitae</a>
+        <a href="https://scholar.google.com/citations?user=Wo7_aAwAAAAJ">Google Scholar</a>
+        <a href="https://osf.io/xh7sv/">OSF</a>
+        <a href="https://www.linkedin.com/in/jing-lin-5a81b8109/">LinkedIn</a>
+      </div>
+      <div class="note" id="n" hidden>Add <b>photo.jpg</b> beside this file to replace the placeholder.</div>
+    </div>
+
+    <div>
+      <h1>Jing Lin</h1>
+      <p class="pron">Jing rhymes with &ldquo;sing.&rdquo;</p>
+      <p class="aff">I am a Postdoctoral Scholar at Stanford Graduate School of Business, working with Prof. Michele J. Gelfand. I am on the 2026-27 academic job market.</p>
+
+      <p>I am a social and organizational psychologist. My research examines how norms, inequality, and culture shape trust and cooperation, both inside organizations and across societies. One stream of my work asks why the same workplace can feel loose for some people and tight for others, and what that asymmetry costs in stress, silence, and turnover. A second stream asks how economic inequality erodes the trust that cooperation and generosity depend on. A third follows people through their daily lives across cultures to understand when they cooperate and how they respond when others break the rules.</p>
+
+      <p>I received my Ph.D. in Social Psychology from Beijing Normal University and completed a postdoctoral fellowship with Prof. Daniel Balliet at Vrije Universiteit Amsterdam. I combine experience sampling and diary methods, economic games and preregistered experiments, large-scale archival panels, and multilevel and computational modeling. Much of my evidence is deliberately collected outside WEIRD contexts, including China, Mexico, Japan, and a small-scale community in Nicaragua.</p>
+
+      <p>Alongside these papers I build shared research infrastructure: a cross-national database of societal threat indicators, data on cooperation with strangers across 48 societies collected with support from the European Research Council, and a 60-nation study of the foundations of trust that I co-direct.</p>
+    </div>
+  </div>
+
+  <section id="research">
+    <h2>Research</h2>
+
+    <h3>Working papers</h3>
+
+    <div class="paper">
+      <p class="t">Women in male-dominated fields live in tighter social worlds</p>
+      <p class="a">with Morgan Weaving, Mo Wang, and Michele J. Gelfand</p>
+      <p class="s"><em>Revise &amp; resubmit</em>, <i>Science Advances</i> &middot; Job market paper</p>
+      <p class="abs">Half of women in STEM leave the field within twelve years, despite dramatic reductions in explicit hiring bias. We identify <i>lived tightness</i>, the chronic scrutiny and anticipated disproportionate sanction women face where they are underrepresented, as a mechanism behind that attrition. Across four preregistered studies (<i>N</i> = 4,492), the gender gap in lived tightness widens as male representation rises across 113 occupations, and accounts for elevated stress, self-censorship, risk avoidance, and turnover intentions above and beyond everyday discrimination.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">Interdependence and cooperation in daily life: An experience-sampling study across societies</p>
+      <p class="a">with Daniel Balliet</p>
+      <p class="s"><em>Under review</em>, <i>Journal of Personality and Social Psychology</i></p>
+      <p class="abs">Over 20,000 naturally occurring interactions from roughly 3,100 adults in the United States, Mexico, and Japan. Situational drivers of cooperation replicated across all three societies; where culture mattered, relational mobility outperformed cultural values as the explanation.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">How people respond to everyday norm violations across societies</p>
+      <p class="a">with Catherine Molho, Daniel Balliet, and colleagues</p>
+      <p class="s">In preparation</p>
+      <p class="abs">A three-wave diary study across Japan, Mexico, and the United States collecting more than 7,000 reports of real norm violations. Culture shapes how disapproval is expressed, through confrontation, gossip, avoidance, or silence, yet the motivational rules driving those choices operate identically across societies.</p>
+    </div>
+
+    <h3>Work in progress</h3>
+
+    <div class="paper">
+      <p class="t">The foundations of trust across 60 nations</p>
+      <p class="a">with Michele J. Gelfand and Ying Lin</p>
+      <p class="abs">A cross-national study distinguishing trust that relies on safeguards and sanctions from trust that presumes good intent, and testing whether societies' exposure to threat shifts the balance between them. Data collection is underway in 60 nations with roughly 18,000 participants.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">Cooperation with strangers across 48 societies</p>
+      <p class="a">with Daniel Balliet</p>
+      <p class="abs">What does it take for strangers to cooperate when there is no shared history to draw on? This project varies five structural features of social interaction across 48 societies (<i>N</i> = 25,828) and asks how societal context changes the answer. Supported by the European Research Council.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">A cross-national database of societal threat indicators</p>
+      <p class="abs">An open resource aggregating countries' exposure to conflict, disasters, disease, and scarcity over time, built from six source databases with verification safeguards. In preparation as an open dataset.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">AI and norms</p>
+      <p class="a">with Michele J. Gelfand</p>
+      <p class="abs">Algorithmic systems increasingly monitor, evaluate, and sanction the people who work under them. This new program asks how the norms governing accountability and trust are rewritten as that shift happens.</p>
+    </div>
+
+    <div class="paper">
+      <p class="t">Wealth and sharing in a small-scale society</p>
+      <p class="a">with Diego Guevara Beltrán</p>
+      <p class="abs">An ego network study in a subsistence community in Nicaragua, measuring wealth, interdependence, and real decisions about sharing food within people's actual social networks.</p>
+    </div>
+
+    <h3>Selected publications</h3>
+    <ul class="plain">
+      <li><span class="yr">2026</span>Aczel, B., Szaszi, B., &hellip; <b>Lin, J.</b>, &hellip; Nosek, B. Investigating the analytical robustness of the social and behavioural sciences. <i>Nature</i>, 652, 135&ndash;142.</li>
+      <li><span class="yr">2024</span><b>Lin, J.</b>, Li, W., Guo, Z., &amp; Kou, Y. When and why does economic inequality predict prosocial behaviour? Examining the role of interpersonal trust among different targets. <i>European Journal of Social Psychology</i>, 54(1), 136&ndash;153.</li>
+      <li><span class="yr">2025</span>Wang, L.-X., Ding, Y., <b>Lin, J.</b>, Shi, X., Huang, Y., &amp; Kou, Y. The impact of increasing subjective economic inequality on prosocial behavior development. <i>Journal of Youth and Adolescence</i>, 54, 1845&ndash;1861.</li>
+      <li><span class="yr">2025</span>Ouyang, L., <b>Lin, J.</b>, Sun, P., &amp; Kou, Y. Unpacking the factors influencing preferences for redistribution. <i>Asian Journal of Social Psychology</i>, 28, e70054.</li>
+      <li><span class="yr">&nbsp;</span><a href="Jing_Lin_CV.pdf">Full publication list in my CV &rarr;</a></li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>I treat teaching the way I treat research: as something to be tested. At Beijing Normal University, I helped design and run a semester-long study embedded in the very course where I served as teaching assistant, tracking nine indicators of student learning across seven waves to see how different forms of feedback shaped engagement. The lesson stuck: motivation responds to timely, specific feedback, so my courses run on frequent low-stakes assignments, prompt responses, and anonymous mid-course surveys rather than a single high-stakes exam. In the classroom, students learn by doing. They play live economic games that make trust and cooperation visible, work with real data from my cross-cultural studies, and end each unit with a decision they must defend with evidence. And because my research shows that the same environment can feel open to some people and restrictive to others, I structure participation deliberately, moving from individual writing to small groups to full-class debate, so that learning never depends on the most confident speaker.</p>
+    <p>I am prepared to teach organizational behavior, leadership, teams, negotiation and conflict management, cross-cultural management, and diversity and inclusion at the undergraduate, MBA, and executive levels; at the graduate level, research methods, experience sampling, multilevel modeling, cross-cultural research design, and open science practice. I am also developing two electives of my own: <i>Trust, Cooperation, and Culture in Organizations</i>, which asks how leaders can design environments where people are willing and able to cooperate, and <i>Managing with AI</i>, which asks when employees and managers should trust decisions made or mediated by machines. I teach in English and Chinese, and I adapt every course to the school's programs and the students in the room.</p>
+  </section>
+
+  <section id="more">
+    <h2>Elsewhere</h2>
+    <p>Outside research I write psychology for people who came for the story and stayed for the evidence. As chief editor of a research outreach account I learned to speak to 27,000 readers at once; in the columns I still write, I try to speak to one early career researcher at a time about how a method actually works. Three countries have taught me to think while moving. Amsterdam gave me canals, the Bay Area gave me trails, and every conference since has given me one more unfamiliar street to walk until an idea settles.</p>
+    <p style="margin-bottom:0">The fastest way to reach me is <a href="mailto:jinglin1@stanford.edu">email</a>.</p>
+  </section>
+
+</main>
+
+<footer class="wrap">Last updated August 2026</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll(
+    '.portrait, .intro h1, .intro .pron, .intro .aff, .intro p, section h2, section h3, .paper, ul.plain li'
+  );
+  els.forEach(function(e){ e.classList.add('fx'); });
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(e){ e.classList.add('in'); }); return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en, i){
+      if(en.isIntersecting){
+        var el = en.target;
+        setTimeout(function(){ el.classList.add('in'); }, Math.min(i*60, 240));
+        io.unobserve(el);
+      }
+    });
+  }, {rootMargin:'0px 0px -6% 0px', threshold:0.05});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>
